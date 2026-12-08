@@ -1,0 +1,99 @@
+{
+  "house_id": "d8de0dc6",
+  "analysis_date": "2026-12-08T20:57:28Z",
+  "analysis_request_id": "4269240a83e54b28ae6021e0a7a8de79",
+  "new_score": 42,
+  "confidence": "niedrig",
+  "summary": "Gesichert: Inserat 420.000 €, 271 m² Wohnfläche, 1.134 m² Grund, sechs Zimmer; Beschreibung nennt Baujahr 2008, Keller, Doppelgarage und 144 m² Nutzfläche. Alle 28 Bilder sind Muster- oder Symbolbilder. Abgeleitet: Hanglage erfordert besondere Prüfung der Entwässerung. Unsicher: tatsächlicher Zustand, Heizung, Energiekennwerte und Kaufbedingungen.",
+  "positive_findings": [
+    "Gesichert: Inserat beschreibt großzügige Flächen und Doppelgarage."
+  ],
+  "risk_findings": [
+    "Gesichert: kein einziges objektbezogenes Foto im Export.",
+    "Unsicher: sämtliche baulichen und technischen Zustandsmerkmale."
+  ],
+  "estimated_investment_eur": {
+    "low": null,
+    "high": null,
+    "confidence": "niedrig",
+    "comment": "Ohne technische Befunde und Leistungsumfang keine belastbare Summe."
+  },
+  "address_hints": [
+    {
+      "hint": "Steyeregg, 8551 Wies",
+      "basis": "Ortsangabe im Listing, keine Hausnummer angegeben.",
+      "confidence": "hoch"
+    }
+  ],
+  "image_findings": [
+    {
+      "image": "images/01.jpg, images/02.jpg, images/03.jpg, images/04.jpg, images/06.jpg, images/07.jpg, images/09.jpg, images/11.jpg, images/12.jpg, images/13.jpg, images/15.jpg, images/17.jpg, images/18.jpg, images/19.jpg, images/20.jpg, images/21.jpg, images/22.jpg, images/23.jpg, images/24.jpg, images/26.jpg, images/27.jpg, images/28.jpg",
+      "area": "Außenmotive",
+      "condition": "Alle als Musterfoto gekennzeichnet; unterschiedliche Häuser, Straßen, Luftbild und Geländerdetail.",
+      "positive": [],
+      "risks": [
+        "Kein Zustandsnachweis"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/10.jpg, images/14.jpg",
+      "area": "Innenmotive",
+      "condition": "Musterfoto eines leeren Zimmers und einer Küche.",
+      "positive": [],
+      "risks": [
+        "Kein Zustandsnachweis"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/05.jpg, images/08.jpg, images/16.jpg, images/25.jpg",
+      "area": "Werbung",
+      "condition": "Symbolbilder mit Werbetexten zu Haus, Wohnraum und Garten.",
+      "positive": [],
+      "risks": [
+        "Kein Zustandsnachweis"
+      ],
+      "confidence": "hoch"
+    }
+  ],
+  "recommendation": "Vor weiterer Kaufprüfung echte Objektbilder und Besichtigung verlangen.",
+  "next_steps": [
+    "Objektbezogene Fotos und Originalunterlagen anfordern.",
+    "Hangentwässerung, Keller, Garage und Heizsystem prüfen."
+  ],
+  "score_reasoning": "Flächen attraktiv, aber fehlender Zustandsnachweis und Energieangaben begrenzen den Score.",
+  "limitations": [
+    "28 exportierte Bilder auf Kontaktbögen geprüft; alle als Muster oder Symbol gekennzeichnet.",
+    "Keine Vor-Ort-Prüfung oder Vergleichsverkäufe."
+  ],
+  "price_assessment": {
+    "asking_price_eur": 420000,
+    "fair_value_low_eur": null,
+    "fair_value_high_eur": null,
+    "suggested_first_offer_eur": null,
+    "suggested_target_price_eur": null,
+    "maximum_recommended_price_eur": null,
+    "confidence": "niedrig",
+    "reasoning": "Keine belastbaren Vergleichsverkäufe und keine technische Kostenkalkulation."
+  },
+  "investment_items": [],
+  "estimated_total_cost_eur": {
+    "low": null,
+    "high": null,
+    "confidence": "niedrig",
+    "includes_purchase_price": false,
+    "includes_acquisition_costs": false,
+    "comment": "Zielpreis und Investitionen nicht belastbar."
+  },
+  "image_coverage": {
+    "exported_images_reviewed": 28,
+    "exterior_images": 0,
+    "interior_images": 0,
+    "technical_or_outbuilding_images": 0,
+    "plans_or_documents": 0,
+    "unclassified_images": 28,
+    "comment": "24 Musterfotos und vier Symbolbilder ausgeschlossen."
+  },
+  "source": "manual_chatgpt_upload"
+}
