@@ -2,14 +2,14 @@
   "kind": "hauscheck_pending_artifact_pointer",
   "version": 2,
   "status": "ready",
-  "created_at": "2026-12-08T19:11:19.628892+00:00",
-  "run_id": 48139053488,
+  "created_at": "2026-12-08T21:01:42.230057+00:00",
+  "run_id": 48160449324,
   "run_attempt": 1,
-  "source_commit": "14f97640717c72053c0ab30cd76edd01ce0b4434",
-  "artifact_id": 16201859125,
-  "artifact_name": "hauscheck-pending-48139053488",
-  "artifact_url": "https://github.com/andreassamitsch/HausCheckAIExchange/actions/runs/48139053488/artifacts/16201859125",
-  "artifact_digest": "57f283fbe77fb09bdc409501ba7d48c13e56b655df36ea5cd985f6bb9b295aff",
+  "source_commit": "7b5713d4cd6807964540bcb68c059677c90dce59",
+  "artifact_id": 16216985116,
+  "artifact_name": "hauscheck-pending-48160449324",
+  "artifact_url": "https://github.com/andreassamitsch/HausCheckAIExchange/actions/runs/48160449324/artifacts/16216985116",
+  "artifact_digest": "68ca03b2cb7924ba21e5848be862dcd3ea2b1d69eda3817074b305f4469a4d8d",
   "expires_after_days": 3,
   "files": [
     {
@@ -17,12 +17,6 @@
       "source_path": "ai_exchange/exports/pending/00e1f275.zip",
       "size_bytes": 1350591,
       "sha256": "632e2491f36a3deb4972e5d723edd8d63d62ea419e3191e9d76904652c871c8f"
-    },
-    {
-      "name": "d8de0dc6.zip",
-      "source_path": "ai_exchange/exports/pending/d8de0dc6.zip",
-      "size_bytes": 1836495,
-      "sha256": "66281868663a4f60faab25a61cb0b2c7bf2e817d5c49b71391c91f858de73edc"
     }
   ]
 }
