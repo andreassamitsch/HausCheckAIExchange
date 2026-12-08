@@ -1,0 +1,66 @@
+{
+  "house_id": "73398391",
+  "analysis_request_id": "db29e52c55e14d98921e98d482cf3f38",
+  "analysis_date": "2026-12-08T19:03:42.918Z",
+  "new_score": 25,
+  "confidence": "mittel",
+  "summary": "Gesichert laut Inserat: Anteil eines Hauses, 640 m² und 1518 m² laut Datenfeld. Abgeleitet: Anteilskauf statt gesichertem Alleineigentum; Flächenzuordnung und Rendite nicht belegt. Unsicher: tatsächlicher technischer Zustand, Kaufumfang und Investitionen.",
+  "positive_findings": [
+    "Gesichert laut Inserat: Anteil eines Hauses, 640 m² und 1518 m² laut Datenfeld"
+  ],
+  "risk_findings": [
+    "Abgeleitet: Anteilskauf statt gesichertem Alleineigentum; Flächenzuordnung und Rendite nicht belegt",
+    "Unsicher: verdeckte Bauteile und Anlagenfunktion."
+  ],
+  "estimated_investment_eur": {
+    "low": null,
+    "high": null,
+    "confidence": "niedrig",
+    "comment": "Technischer Befund und Mengen fehlen."
+  },
+  "address_hints": [
+    {
+      "hint": "Altenmarkt bei Wies",
+      "basis": "Inseratsort",
+      "confidence": "mittel"
+    }
+  ],
+  "image_findings": [
+    {
+      "image": "Alle exportierten JPGs, Nummern siehe Befund",
+      "area": "Bildgruppen",
+      "condition": "01: großes Gebäude mit Garten und Carport; 02: perspektivische Zeichnung, kein Zustandsnachweis",
+      "positive": [],
+      "risks": [
+        "Anteilskauf statt gesichertem Alleineigentum; Flächenzuordnung und Rendite nicht belegt"
+      ],
+      "confidence": "mittel"
+    }
+  ],
+  "recommendation": "Für Eigenheimkauf zurückstellen, bis Risiken geklärt sind.",
+  "next_steps": [
+    "Kaufumfang und genehmigte Flächen bestätigen.",
+    "Energieausweis, Heizung, Dach und Feuchteschutz prüfen."
+  ],
+  "score_reasoning": "Anteilskauf statt gesichertem Alleineigentum; Flächenzuordnung und Rendite nicht belegt",
+  "limitations": [
+    "Bildprüfung anhand sämtlicher exportierter JPGs als Kontaktbögen; keine technische Besichtigung.",
+    "Keine belastbaren Vergleichsverkäufe."
+  ],
+  "price_assessment": {
+    "asking_price_eur": 88500,
+    "fair_value_low_eur": null,
+    "fair_value_high_eur": null,
+    "confidence": "niedrig",
+    "reasoning": "Vergleichsverkäufe und technischer Befund fehlen."
+  },
+  "image_coverage": {
+    "exported_images_reviewed": 2,
+    "exterior_images": 1,
+    "interior_images": 0,
+    "technical_or_outbuilding_images": 0,
+    "plans_or_documents": 1,
+    "unclassified_images": 0
+  },
+  "source": "manual_chatgpt_upload"
+}
