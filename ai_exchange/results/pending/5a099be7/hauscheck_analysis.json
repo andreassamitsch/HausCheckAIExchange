@@ -1,0 +1,65 @@
+{
+  "house_id": "5a099be7",
+  "analysis_request_id": "aa903535abd947a2abf521f90f375e3d",
+  "analysis_date": "2026-12-08T19:04:08.061Z",
+  "new_score": 55,
+  "confidence": "mittel",
+  "summary": "Gesichert laut Inserat: 140 m², 1239 m² Grund, fünf Zimmer, HWB 217,4, fGEE 2,56. Abgeleitet: Ältere Ausstattung und unbekannte Heizung. Unsicher: tatsächlicher technischer Zustand, Kaufumfang und Investitionen.",
+  "positive_findings": [
+    "Gesichert laut Inserat: 140 m², 1239 m² Grund, fünf Zimmer, HWB 217,4, fGEE 2,56"
+  ],
+  "risk_findings": [
+    "Abgeleitet: Ältere Ausstattung und unbekannte Heizung",
+    "Unsicher: verdeckte Bauteile und Anlagenfunktion."
+  ],
+  "estimated_investment_eur": {
+    "low": null,
+    "high": null,
+    "confidence": "niedrig",
+    "comment": "Technischer Befund und Mengen fehlen."
+  },
+  "address_hints": [
+    {
+      "hint": "Pölfing-Brunn",
+      "basis": "Inseratsort",
+      "confidence": "mittel"
+    }
+  ],
+  "image_findings": [
+    {
+      "image": "Alle exportierten JPGs, Nummern siehe Befund",
+      "area": "Bildgruppen",
+      "condition": "01,02,04,05,10,11: Haus und Garten; 03,07,08: Essplatz, Wohnzimmer, Flur; 06: Dusche; 09: ältere Küche",
+      "positive": [],
+      "risks": [
+        "Ältere Ausstattung und unbekannte Heizung"
+      ],
+      "confidence": "mittel"
+    }
+  ],
+  "recommendation": "Nur nach Klärung der technischen Risiken weiterprüfen.",
+  "next_steps": [
+    "Kaufumfang und genehmigte Flächen bestätigen.",
+    "Energieausweis, Heizung, Dach und Feuchteschutz prüfen."
+  ],
+  "score_reasoning": "Ältere Ausstattung und unbekannte Heizung",
+  "limitations": [
+    "Alle exportierten JPGs als Kontaktbögen gesichtet; keine technische Besichtigung.",
+    "Keine belastbaren Vergleichsverkäufe."
+  ],
+  "price_assessment": {
+    "asking_price_eur": 295000,
+    "fair_value_low_eur": null,
+    "fair_value_high_eur": null,
+    "confidence": "niedrig",
+    "reasoning": "Vergleichsverkäufe und technischer Befund fehlen."
+  },
+  "image_coverage": {
+    "exported_images_reviewed": 11,
+    "exterior_images": 6,
+    "interior_images": 5,
+    "technical_or_outbuilding_images": 0,
+    "plans_or_documents": 0,
+    "unclassified_images": 0
+  }
+}
