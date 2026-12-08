@@ -1,0 +1,65 @@
+{
+  "house_id": "dda4b756",
+  "analysis_request_id": "a5cb963263f344efaf9d75d6dfc3b775",
+  "analysis_date": "2026-12-08T19:03:48.943Z",
+  "new_score": 78,
+  "confidence": "mittel",
+  "summary": "Gesichert laut Inserat: 229 m², 1150 m² Grund, sechs Zimmer, Baujahr 1974, HWB 50,3, fGEE 1,12; provisionsfrei laut Titel. Abgeleitet: Heizsystem und Sanierungsnachweise offen; ältere Holzoberflächen und Sanitär. Unsicher: tatsächlicher technischer Zustand, Kaufumfang und Investitionen.",
+  "positive_findings": [
+    "Gesichert laut Inserat: 229 m², 1150 m² Grund, sechs Zimmer, Baujahr 1974, HWB 50,3, fGEE 1,12; provisionsfrei laut Titel"
+  ],
+  "risk_findings": [
+    "Abgeleitet: Heizsystem und Sanierungsnachweise offen; ältere Holzoberflächen und Sanitär",
+    "Unsicher: verdeckte Bauteile und Anlagenfunktion."
+  ],
+  "estimated_investment_eur": {
+    "low": null,
+    "high": null,
+    "confidence": "niedrig",
+    "comment": "Technischer Befund und Mengen fehlen."
+  },
+  "address_hints": [
+    {
+      "hint": "Eibiswald",
+      "basis": "Inseratsort",
+      "confidence": "mittel"
+    }
+  ],
+  "image_findings": [
+    {
+      "image": "Alle exportierten JPGs, Nummern siehe Befund",
+      "area": "Bildgruppen",
+      "condition": "02,04,05,07,14,16,18: Haus, überdachte Terrasse und Garten; 01,03,08,09,12,15,17: Flur, Zimmer, Küche, Bad mit Dusche; 06: Werkstatt/Keller; 20: grüner Kessel und Leitungen, Energieträger unklar; 10: Energieausweisgrafik; 11,13,19: Grundrisse",
+      "positive": [],
+      "risks": [
+        "Heizsystem und Sanierungsnachweise offen; ältere Holzoberflächen und Sanitär"
+      ],
+      "confidence": "mittel"
+    }
+  ],
+  "recommendation": "Besichtigung und technische Unterlagen anfordern.",
+  "next_steps": [
+    "Kaufumfang und genehmigte Flächen bestätigen.",
+    "Energieausweis, Heizung, Dach und Feuchteschutz prüfen."
+  ],
+  "score_reasoning": "Heizsystem und Sanierungsnachweise offen; ältere Holzoberflächen und Sanitär",
+  "limitations": [
+    "Bildprüfung anhand sämtlicher exportierter JPGs als Kontaktbögen; keine technische Besichtigung.",
+    "Keine belastbaren Vergleichsverkäufe."
+  ],
+  "price_assessment": {
+    "asking_price_eur": 377000,
+    "fair_value_low_eur": null,
+    "fair_value_high_eur": null,
+    "confidence": "niedrig",
+    "reasoning": "Vergleichsverkäufe und technischer Befund fehlen."
+  },
+  "image_coverage": {
+    "exported_images_reviewed": 20,
+    "exterior_images": 7,
+    "interior_images": 7,
+    "technical_or_outbuilding_images": 2,
+    "plans_or_documents": 4,
+    "unclassified_images": 0
+  }
+}
