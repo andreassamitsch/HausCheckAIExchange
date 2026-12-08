@@ -2,14 +2,14 @@
   "kind": "hauscheck_pending_artifact_pointer",
   "version": 2,
   "status": "ready",
-  "created_at": "2026-12-08T19:05:39.424130+00:00",
-  "run_id": 48137935491,
+  "created_at": "2026-12-08T19:06:16.005438+00:00",
+  "run_id": 48138038068,
   "run_attempt": 1,
-  "source_commit": "ea2dd514f8b90a657c700e831c6ba790064762f1",
-  "artifact_id": 16203351435,
-  "artifact_name": "hauscheck-pending-48137935491",
-  "artifact_url": "https://github.com/andreassamitsch/HausCheckAIExchange/actions/runs/48137935491/artifacts/16203351435",
-  "artifact_digest": "4b124d4b570f6e551d7433c172876261bc1d16ee1d55a242d5b2888f49f5e87f",
+  "source_commit": "f11c972f9ed3fa18e30112f64ba7c02f2ff62e7f",
+  "artifact_id": 16200854050,
+  "artifact_name": "hauscheck-pending-48138038068",
+  "artifact_url": "https://github.com/andreassamitsch/HausCheckAIExchange/actions/runs/48138038068/artifacts/16200854050",
+  "artifact_digest": "871accaee61170226ecff2983b48327799324d4fb3ae2ea3f2368fbe4a728d6d",
   "expires_after_days": 3,
   "files": [
     {
@@ -17,12 +17,6 @@
       "source_path": "ai_exchange/exports/pending/00e1f275.zip",
       "size_bytes": 1350591,
       "sha256": "632e2491f36a3deb4972e5d723edd8d63d62ea419e3191e9d76904652c871c8f"
-    },
-    {
-      "name": "73398391.zip",
-      "source_path": "ai_exchange/exports/pending/73398391.zip",
-      "size_bytes": 438432,
-      "sha256": "d7a384c3d8decebc92641f708e211f90bb4c67d63fa548cb8c603fe14a486fd0"
     },
     {
       "name": "a784d7e4.zip",
@@ -33,14 +27,8 @@
     {
       "name": "d8de0dc6.zip",
       "source_path": "ai_exchange/exports/pending/d8de0dc6.zip",
-      "size_bytes": 1575658,
-      "sha256": "c04fd150d1c0c03cea5a441c13db3b74b5ccc3c6954734bee46903a4faf3db7b"
-    },
-    {
-      "name": "dda4b756.zip",
-      "source_path": "ai_exchange/exports/pending/dda4b756.zip",
-      "size_bytes": 3372258,
-      "sha256": "5285d7d456ec7571a4f5b5d8737f01af92b8ab1960c169d03db0db912a456175"
+      "size_bytes": 1836495,
+      "sha256": "66281868663a4f60faab25a61cb0b2c7bf2e817d5c49b71391c91f858de73edc"
     }
   ]
 }
