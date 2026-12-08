@@ -1,0 +1,128 @@
+{
+  "house_id": "00e1f275",
+  "analysis_date": "2026-12-08T20:57:28Z",
+  "analysis_request_id": "965e4c22506d440b91026bf1e9f7a2e4",
+  "new_score": 48,
+  "confidence": "mittel",
+  "summary": "Gesichert: Inserat 349.000 €, 154 m² Wohnfläche, 1.794 m² Grund, Baujahr 1970, Öl-Zentralheizung, HWB 320, fGEE 3,76. Abgeleitet: teilweise aufgefrischte Wohnräume, energetischer Modernisierungsbedarf wahrscheinlich. Unsicher: Kessel, Tank, Dach, Kellerfeuchte, Küche und tatsächliche Betriebskosten.",
+  "positive_findings": [
+    "Gesichert: Garten, Garage, Balkon, helle Räume und Bad sichtbar."
+  ],
+  "risk_findings": [
+    "Abgeleitet: hoher Wärmebedarf und ältere Haustechnik können erhebliche Kosten verursachen.",
+    "Unsicher: Kellerfeuchte und Zustand der Ölanlage."
+  ],
+  "estimated_investment_eur": {
+    "low": null,
+    "high": null,
+    "confidence": "niedrig",
+    "comment": "Ohne technische Befunde und Leistungsumfang keine belastbare Summe."
+  },
+  "address_hints": [
+    {
+      "hint": "Raum Wies/Eibiswald, Kowaldstraße 2 laut Beschreibung",
+      "basis": "Beschreibung nennt Straße, strukturiertes Feld nur Gemeinde; nicht als bestätigt behandeln.",
+      "confidence": "mittel"
+    }
+  ],
+  "image_findings": [
+    {
+      "image": "images/01.jpg, images/09.jpg, images/12.jpg",
+      "area": "Wohnräume",
+      "condition": "Leere helle Zimmer, Holzdekorböden, Heizkörper, offene Deckenkabel in 01.",
+      "positive": [],
+      "risks": [
+        "Elektro und Fensteralter prüfen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/04.jpg, images/05.jpg",
+      "area": "Bad und Flur",
+      "condition": "Eckwanne, WC, Fenster; Flur mit Heizkörper und Verteiler.",
+      "positive": [],
+      "risks": [
+        "Abdichtung und Leitungen prüfen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/02.jpg, images/06.jpg, images/07.jpg, images/10.jpg",
+      "area": "Fassade",
+      "condition": "Orange Fassade, grauer Sockel, Balkon, Garage und Hausnummernschild.",
+      "positive": [],
+      "risks": [
+        "Dach und Sockel prüfen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/03.jpg, images/11.jpg",
+      "area": "Garten",
+      "condition": "Talblick, Bäume, Terrasse und Außentreppe.",
+      "positive": [],
+      "risks": [
+        "Entwässerung und Geländer prüfen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/08.jpg, images/13.jpg",
+      "area": "Untergeschoss",
+      "condition": "Gefliester Bereich mit sichtbaren Rohren und Treppe.",
+      "positive": [],
+      "risks": [
+        "Feuchte und Rohrzustand prüfen"
+      ],
+      "confidence": "hoch"
+    }
+  ],
+  "recommendation": "Nur nach energetischer und technischer Bestandsaufnahme weiterverfolgen.",
+  "next_steps": [
+    "Energieausweis und Heizverbrauch anfordern.",
+    "Dach, Keller, Tank, Elektrik und Küche prüfen."
+  ],
+  "score_reasoning": "Garten und sichtbare Wohnräume positiv; hoher HWB und unklare Technik begrenzen den Score.",
+  "limitations": [
+    "13 exportierte Bilder auf Kontaktbögen geprüft; keine Kessel- oder Küchenbilder.",
+    "Keine Vor-Ort-Prüfung oder Vergleichsverkäufe."
+  ],
+  "price_assessment": {
+    "asking_price_eur": 349000,
+    "fair_value_low_eur": null,
+    "fair_value_high_eur": null,
+    "suggested_first_offer_eur": null,
+    "suggested_target_price_eur": null,
+    "maximum_recommended_price_eur": null,
+    "confidence": "niedrig",
+    "reasoning": "Keine belastbaren Vergleichsverkäufe und keine technische Kostenkalkulation."
+  },
+  "investment_items": [
+    {
+      "category": "Energie",
+      "measure": "Hülle und Ölheizung prüfen",
+      "priority": "kurzfristig",
+      "low_eur": null,
+      "high_eur": null,
+      "confidence": "niedrig",
+      "basis": "HWB 320 und Öl laut Inserat"
+    }
+  ],
+  "estimated_total_cost_eur": {
+    "low": null,
+    "high": null,
+    "confidence": "niedrig",
+    "includes_purchase_price": false,
+    "includes_acquisition_costs": false,
+    "comment": "Zielpreis und Investitionen nicht belastbar."
+  },
+  "image_coverage": {
+    "exported_images_reviewed": 13,
+    "exterior_images": 6,
+    "interior_images": 5,
+    "technical_or_outbuilding_images": 2,
+    "plans_or_documents": 0,
+    "unclassified_images": 0,
+    "comment": "Alle 13 Bilder gesichtet."
+  }
+}
