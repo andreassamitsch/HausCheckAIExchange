@@ -1,0 +1,13 @@
+{
+  "kind": "hauscheck_processed_artifact",
+  "version": 1,
+  "artifact_id": 16216985116,
+  "artifact_name": "hauscheck-pending-48160449324",
+  "run_id": 48160449324,
+  "processed_at": "2026-12-08T22:57:10Z",
+  "status": "complete",
+  "processed_house_ids": [
+    "00e1f275"
+  ],
+  "errors": []
+}
