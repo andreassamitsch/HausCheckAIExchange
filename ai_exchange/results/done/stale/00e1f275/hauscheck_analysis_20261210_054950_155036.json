@@ -1,0 +1,243 @@
+{
+  "house_id": "00e1f275",
+  "analysis_request_id": "965e4c22506d440b91026bf1e9f7a2e4",
+  "analysis_date": "2026-12-10T05:48:00Z",
+  "new_score": 55,
+  "confidence": "mittel",
+  "summary": "Gesichert laut Inserat: 349.000 EUR, 154 m² Wohnfläche, 1794 m² Grundstück, Baujahr 1970, Öl-Zentralheizung, HWB 320, fGEE 3,76. Abgeleitet: teilweise optisch modernisierte Wohnräume, erheblicher energetischer Prüfbedarf. Unsicher: technische Substanz, Sanierungskosten und Marktwert.",
+  "positive_findings": [
+    "Gesichert im Bild: Balkon, Garten, Garage, helle Wohnräume und Bad mit Fenster."
+  ],
+  "risk_findings": [
+    "Gesichert laut Inserat: hoher HWB und Ölheizung.",
+    "Abgeleitet: energetischer Modernisierungsbedarf.",
+    "Unsicher: Kellerfeuchte, Dach, Elektrik, Fenster und Leitungen."
+  ],
+  "estimated_investment_eur": {
+    "low": null,
+    "high": null,
+    "confidence": "niedrig",
+    "comment": "Keine belastbare Kostenschätzung ohne Bestandsaufnahme."
+  },
+  "address_hints": [
+    {
+      "hint": "Kowaldstraße 2, 8552 Wies",
+      "basis": "Scout-Beschreibung und sichtbare Hausnummer 2 in Bild 07; listing address_status municipality_only, daher nicht bestätigt.",
+      "confidence": "mittel"
+    }
+  ],
+  "image_findings": [
+    {
+      "image": "images/01.jpg",
+      "area": "Wohnraum",
+      "condition": "Gesichert sichtbar: Holzoptikboden, Glastür, Heizkörper. Unsicher: Offene Leitungen und Lampenanschluss",
+      "positive": [
+        "Holzoptikboden, Glastür, Heizkörper"
+      ],
+      "risks": [
+        "Offene Leitungen und Lampenanschluss"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/02.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Balkon, Garage, verputzte Fassade. Unsicher: Dachaufbau nicht prüfbar",
+      "positive": [
+        "Balkon, Garage, verputzte Fassade"
+      ],
+      "risks": [
+        "Dachaufbau nicht prüfbar"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/03.jpg",
+      "area": "Garten",
+      "condition": "Gesichert sichtbar: Grünfläche und Aussicht. Unsicher: Grundstücksgrenzen unbekannt",
+      "positive": [
+        "Grünfläche und Aussicht"
+      ],
+      "risks": [
+        "Grundstücksgrenzen unbekannt"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/04.jpg",
+      "area": "Bad",
+      "condition": "Gesichert sichtbar: Fenster, Eckwanne, WC, Fliesen. Unsicher: Alter und Abdichtung unbekannt",
+      "positive": [
+        "Fenster, Eckwanne, WC, Fliesen"
+      ],
+      "risks": [
+        "Alter und Abdichtung unbekannt"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/05.jpg",
+      "area": "Flur",
+      "condition": "Gesichert sichtbar: Heizkörper, Verteilerkasten, Fliesen. Unsicher: Elektroinstallation nicht prüfbar",
+      "positive": [
+        "Heizkörper, Verteilerkasten, Fliesen"
+      ],
+      "risks": [
+        "Elektroinstallation nicht prüfbar"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/06.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Garage, Balkon und Zufahrt. Unsicher: Finger verdeckt kleinen Bildbereich",
+      "positive": [
+        "Garage, Balkon und Zufahrt"
+      ],
+      "risks": [
+        "Finger verdeckt kleinen Bildbereich"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/07.jpg",
+      "area": "Fassade",
+      "condition": "Gesichert sichtbar: Verputzte Wand, Fenster, Nummer 2. Unsicher: Dämmung unbekannt",
+      "positive": [
+        "Verputzte Wand, Fenster, Nummer 2"
+      ],
+      "risks": [
+        "Dämmung unbekannt"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/08.jpg",
+      "area": "Keller",
+      "condition": "Gesichert sichtbar: Gefliester Boden, Treppe. Unsicher: Wandverunreinigungen; Feuchte nicht nachgewiesen",
+      "positive": [
+        "Gefliester Boden, Treppe"
+      ],
+      "risks": [
+        "Wandverunreinigungen; Feuchte nicht nachgewiesen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/09.jpg",
+      "area": "Wohnraum",
+      "condition": "Gesichert sichtbar: Holzoptikboden und dekorative Wand. Unsicher: Untergrund unbekannt",
+      "positive": [
+        "Holzoptikboden und dekorative Wand"
+      ],
+      "risks": [
+        "Untergrund unbekannt"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/10.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Garten, Außentreppe, Balkon. Unsicher: Treppensicherheit prüfen",
+      "positive": [
+        "Garten, Außentreppe, Balkon"
+      ],
+      "risks": [
+        "Treppensicherheit prüfen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/11.jpg",
+      "area": "Garten",
+      "condition": "Gesichert sichtbar: Bepflanzung und Terrasse. Unsicher: Entwässerung und Stützkonstruktion prüfen",
+      "positive": [
+        "Bepflanzung und Terrasse"
+      ],
+      "risks": [
+        "Entwässerung und Stützkonstruktion prüfen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/12.jpg",
+      "area": "Wohnraum",
+      "condition": "Gesichert sichtbar: Große Fenster, Balkonzugang, Holzoptikboden. Unsicher: Fensterqualität unbekannt",
+      "positive": [
+        "Große Fenster, Balkonzugang, Holzoptikboden"
+      ],
+      "risks": [
+        "Fensterqualität unbekannt"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/13.jpg",
+      "area": "Keller",
+      "condition": "Gesichert sichtbar: Nebenraum mit freiliegenden Leitungen. Unsicher: Leitungszustand und Feuchte prüfen",
+      "positive": [
+        "Nebenraum mit freiliegenden Leitungen"
+      ],
+      "risks": [
+        "Leitungszustand und Feuchte prüfen"
+      ],
+      "confidence": "mittel"
+    }
+  ],
+  "recommendation": "Prüfen; Besichtigung nur mit energetischer und technischer Bestandsaufnahme, kein Kaufangebot ohne Kostengrundlage.",
+  "next_steps": [
+    "Energieausweis und Heizverbrauch anfordern",
+    "Dach, Dämmung, Fenster, Elektrik, Öltank und Kellerfeuchte prüfen",
+    "Grundriss, Küche, Sanierungsnachweise und Adresse bestätigen",
+    "Vergleichspreise und Angebote für Sanierung einholen"
+  ],
+  "score_reasoning": "Eigenständige qualitative Bewertung: Grundstück und Wohnfläche sowie sichtbare Wohnqualität positiv; hohe Energiekennzahlen und technische Unsicherheit deutlich negativ. 55/100, Kategorie prüfen.",
+  "limitations": [
+    "13 exportierte Bilder von 39 Medienreferenzen anhand Kontaktbogen geprüft; keine Küche oder Pläne sichtbar.",
+    "Keine Exposé-Dokumente enthalten.",
+    "REMAX-Wasserzeichen allein kein Hinweis auf KI-Bearbeitung; keine erkennbare KI-Kennzeichnung, Authentizität nicht verifiziert.",
+    "Keine Vor-Ort-Prüfung."
+  ],
+  "price_assessment": {
+    "asking_price_eur": 349000,
+    "fair_value_low_eur": null,
+    "fair_value_high_eur": null,
+    "suggested_first_offer_eur": null,
+    "suggested_target_price_eur": null,
+    "maximum_recommended_price_eur": null,
+    "confidence": "niedrig",
+    "reasoning": "Keine Vergleichstransaktionen oder belastbaren Sanierungskosten."
+  },
+  "investment_items": [
+    {
+      "category": "Energie",
+      "measure": "Heizung und Gebäudehülle fachlich bewerten",
+      "priority": "kurzfristig",
+      "low_eur": null,
+      "high_eur": null,
+      "confidence": "mittel",
+      "basis": "HWB 320, fGEE 3,76, Ölheizung"
+    }
+  ],
+  "estimated_total_cost_eur": {
+    "low": null,
+    "high": null,
+    "confidence": "niedrig",
+    "comment": "Zielpreis und Investitionen unbekannt."
+  },
+  "image_coverage": {
+    "exported_images_reviewed": 13,
+    "exterior_images": 6,
+    "interior_images": 5,
+    "technical_or_outbuilding_images": 2,
+    "plans_or_documents": 0,
+    "unclassified_images": 0,
+    "comment": "Alle 13 Bilder im Kontaktbogen visuell geprüft."
+  },
+  "hauscheck_archive": {
+    "category": "stale",
+    "reason": "Auftragskennung gehört zu einem anderen Export (965e4c22506d statt 208948087ebc)",
+    "source_path": "ai_exchange/results/pending/00e1f275/hauscheck_analysis.json",
+    "archived_at": "2026-12-10T05:49:50.155024+00:00"
+  }
+}
