@@ -1,0 +1,352 @@
+{
+  "house_id": "d8de0dc6",
+  "analysis_request_id": "10605d2d5809422587322c53cc693afe",
+  "analysis_date": "2026-12-10T01:59:03.569Z",
+  "new_score": 49,
+  "confidence": "niedrig",
+  "summary": "Gesichert als Inseratsangaben: 420.000 EUR, rund 271 m² Wohnfläche, 1.134 m² Grundstück, sechs Zimmer, Steyeregg/Wies. Beschreibung nennt Baujahr 2008, Hanglage, Keller mit rund 144 m² Nutzfläche, Doppelgarage und ausgebautes Dachgeschoss. Gesichert visuell: alle 29 exportierten Bilder sind Musterfotos oder Symbolbilder. Abgeleitet: großzügiges Raumangebot könnte attraktiv sein. Unsicher: tatsächlicher Zustand, Energie, Heizung, rechtliche und Verkaufsbedingungen.",
+  "positive_findings": [
+    "Gesichert laut Inserat: großzügige Wohn- und Grundstücksfläche, sechs Zimmer.",
+    "Abgeleitet aus Beschreibung: Doppelgarage und zusätzliche Kellerflächen bieten Nutzungspotenzial."
+  ],
+  "risk_findings": [
+    "Gesichert: kein einziges exportiertes Bild ist als echtes Objektfoto belastbar; auch Küche und Wohnraum sind Musterfotos.",
+    "Unsicher: Hangstabilität, Entwässerung, Kellerfeuchte, Dach, Heizung, Energiekennzahlen und Sanierungsbedarf.",
+    "Unsicher: Verkaufsverfahren und tatsächliche Besichtigungsmöglichkeit."
+  ],
+  "estimated_investment_eur": {
+    "low": null,
+    "high": null,
+    "confidence": "niedrig",
+    "comment": "Keine objektbezogenen Zustandsbilder oder technischen Unterlagen; keine seriöse Schätzung."
+  },
+  "address_hints": [
+    {
+      "hint": "Steyeregg, 8551 Wies",
+      "basis": "listing.json und Feldherkunft; als exact markiert, aber keine Hausnummer im exportierten Text.",
+      "confidence": "hoch"
+    }
+  ],
+  "image_findings": [
+    {
+      "image": "images/01.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Weißes Einfamilienhaus; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/02.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Ziegelhaus mit Garage; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/03.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Luftbild Siedlung; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/04.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Holzoptikboden; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/05.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Häuser an Straße; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/06.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Haus mit Werbeslogan; Symbolbild/Werbegrafik. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/07.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Giebelhäuser; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/08.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Wohnstraße; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/09.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Ziegelgiebel; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/10.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Gelbes Haus; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/11.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Siedlung hinter Feld; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/12.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Haus mit Werbeslogan; Symbolbild/Werbegrafik. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/13.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Terrasse und Wintergarten; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/14.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Leerer Wohnraum; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/15.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Ziegelhaus mit Terrasse; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/16.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Reihe Giebelhäuser; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/17.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Garten und Haus; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/18.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Küche; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/19.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Bungalow; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/20.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Wohnzimmer mit Werbetext; Symbolbild/Werbegrafik. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/21.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Wohnstraße; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/22.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Häuser mit Vorgarten; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/23.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Giebelhäuser an Straße; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/24.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Siedlung am Hang; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/25.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Häuser hinter Wiese; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/26.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Giebel mit Rollläden; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/27.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Weißes Haus mit roten Läden; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/28.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Garten mit Werbetext; Symbolbild/Werbegrafik. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "image": "images/29.jpg",
+      "area": "Nicht objektbezogen",
+      "condition": "Gesichert sichtbar: Schmiedeeisernes Geländer; als Musterfoto gekennzeichnet. Kein Zustandsnachweis.",
+      "positive": [],
+      "risks": [
+        "Keine Aussage über das tatsächliche Objekt möglich."
+      ],
+      "confidence": "hoch"
+    }
+  ],
+  "image_coverage": {
+    "exported_images_reviewed": 29,
+    "exterior_images": 0,
+    "interior_images": 0,
+    "technical_or_outbuilding_images": 0,
+    "plans_or_documents": 0,
+    "unclassified_images": 29,
+    "comment": "Alle 29 visuell geprüft. 25 Musterfotos und 4 Symbol-/Werbebilder, ausschließlich als nicht objektbezogen gezählt; keine echten Innen-, Außen-, Technik- oder Planbilder."
+  },
+  "recommendation": "Kritisch hinsichtlich Beleglage, nicht zwingend Bausubstanz. Erst nach echten Fotos, Gutachten und Besichtigung weiterverfolgen.",
+  "next_steps": [
+    "Objektbezogene Fotos sämtlicher Räume und Außenbereiche sowie Grundrisse anfordern.",
+    "Verkaufsverfahren, Besichtigungsrecht, Lasten und Übergabe klären.",
+    "Energieausweis, Heizung, Baujahr und Flächenaufstellung bestätigen.",
+    "Hangentwässerung, Stützkonstruktionen und Keller prüfen."
+  ],
+  "score_reasoning": "49/100: nominell rund 1.550 EUR/m² und große Fläche positiv; massive Beleglücke und unbekannte Energie-/Technikdaten begrenzen die Bewertung. Kein Nachweis eines schlechten Bauzustands.",
+  "limitations": [
+    "Keine echten Objektfotos im Export, keine Exposé-Dokumente, keine Besichtigung.",
+    "Baujahr nur aus Beschreibung, nicht strukturiert bestätigt.",
+    "Keine Marktvergleichsdaten."
+  ],
+  "price_assessment": {
+    "asking_price_eur": 420000,
+    "fair_value_low_eur": null,
+    "fair_value_high_eur": null,
+    "confidence": "niedrig",
+    "reasoning": "Flächenpreis allein erlaubt ohne Zustand und Vergleichsdaten keine faire Kaufpreisspanne."
+  },
+  "source": "manual_chatgpt_upload"
+}
