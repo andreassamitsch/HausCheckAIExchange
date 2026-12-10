@@ -1,0 +1,197 @@
+{
+  "house_id": "00e1f275",
+  "analysis_request_id": "965e4c22506d440b91026bf1e9f7a2e4",
+  "analysis_date": "2026-12-10T01:58:45.141Z",
+  "new_score": 55,
+  "confidence": "mittel",
+  "summary": "Gesichert als Inseratsangaben: 349.000 EUR, 154 m² Wohnfläche, 1.794 m² Grundstück, Baujahr 1970, HWB 320, fGEE 3,76. Bilder zeigen Garten, Balkon, mehrere leere Wohnräume, Bad und Keller. Abgeleitet: erheblicher energetischer Modernisierungsbedarf wahrscheinlich. Unsicher: tatsächlicher technischer Zustand und genaue Adresse.",
+  "positive_findings": [
+    "Gesichert sichtbar: großer Garten mit Aussicht, Balkon, helle Räume, Bad mit Fenster, Garage.",
+    "Abgeleitet: teilweise optisch erneuerte Bodenbeläge und Fenster."
+  ],
+  "risk_findings": [
+    "Gesichert laut Inserat: sehr hoher HWB 320 und fGEE 3,76; Ölheizung angegeben.",
+    "Abgeleitet: energetische Sanierung wahrscheinlich wirtschaftlich relevant.",
+    "Unsicher: Kellerwandspuren können Feuchte oder Verschmutzung sein; keine Schimmeldiagnose.",
+    "Unsicher: Küche nicht gezeigt, Dachaufbau, Dämmung, Elektrik und Heizungsalter unbekannt."
+  ],
+  "estimated_investment_eur": {
+    "low": null,
+    "high": null,
+    "confidence": "niedrig",
+    "comment": "Ohne Bauteilflächen, Anlagenalter und Befund keine belastbare Gesamtsumme."
+  },
+  "address_hints": [
+    {
+      "hint": "Kowaldstraße 2, Wies – unbestätigter Hinweis",
+      "basis": "Scout-Beschreibung; listing führt nur Gemeinde und widersprüchlich Eibiswald/Wies.",
+      "confidence": "mittel"
+    }
+  ],
+  "image_findings": [
+    {
+      "image": "images/01.jpg",
+      "area": "Innen",
+      "condition": "Gesichert sichtbar: Leerer Raum, Holzbodenoptik, Heizkörper, Gartentür; offene Leitungsenden",
+      "positive": [],
+      "risks": [
+        "Verdeckter technischer Zustand nicht beurteilbar."
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/02.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Orange Fassade, Balkon, Garage im Sockel",
+      "positive": [],
+      "risks": [
+        "Verdeckter technischer Zustand nicht beurteilbar."
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/03.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Garten mit Bäumen und Fernblick",
+      "positive": [],
+      "risks": [
+        "Verdeckter technischer Zustand nicht beurteilbar."
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/04.jpg",
+      "area": "Innen",
+      "condition": "Gesichert sichtbar: Gefliestes Bad mit Eckwanne, WC, Fenster; älterer Stil",
+      "positive": [],
+      "risks": [
+        "Verdeckter technischer Zustand nicht beurteilbar."
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/05.jpg",
+      "area": "Innen",
+      "condition": "Gesichert sichtbar: Flur mit Fliesen, Heizkörper und Verteiler",
+      "positive": [],
+      "risks": [
+        "Verdeckter technischer Zustand nicht beurteilbar."
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/06.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Front mit Balkon, Rollläden und Zufahrt",
+      "positive": [],
+      "risks": [
+        "Verdeckter technischer Zustand nicht beurteilbar."
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/07.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Seitenfassade, Fenster, Zählerkasten, Schild",
+      "positive": [],
+      "risks": [
+        "Verdeckter technischer Zustand nicht beurteilbar."
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/08.jpg",
+      "area": "Technik",
+      "condition": "Gesichert sichtbar: Kellerzugang, Fliesen, Feuerlöscher, Wandspuren im Sockelbereich",
+      "positive": [],
+      "risks": [
+        "Unsicher: Wandspuren auf Feuchtigkeit prüfen."
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/09.jpg",
+      "area": "Innen",
+      "condition": "Gesichert sichtbar: Leerer Raum mit Holzoptikboden und Fototapete",
+      "positive": [],
+      "risks": [
+        "Verdeckter technischer Zustand nicht beurteilbar."
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/10.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Giebelseite, Außentreppe und Garten",
+      "positive": [],
+      "risks": [
+        "Verdeckter technischer Zustand nicht beurteilbar."
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/11.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Terrasse, Geländer, Stufen und bepflanzter Garten",
+      "positive": [],
+      "risks": [
+        "Verdeckter technischer Zustand nicht beurteilbar."
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/12.jpg",
+      "area": "Innen",
+      "condition": "Gesichert sichtbar: Heller Raum mit großen Fenstern, Balkontür und Heizkörpern",
+      "positive": [],
+      "risks": [
+        "Verdeckter technischer Zustand nicht beurteilbar."
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/13.jpg",
+      "area": "Technik",
+      "condition": "Gesichert sichtbar: Keller mit sichtbaren Leitungen, Treppe und Wandspuren",
+      "positive": [],
+      "risks": [
+        "Unsicher: Wandspuren auf Feuchtigkeit prüfen."
+      ],
+      "confidence": "mittel"
+    }
+  ],
+  "image_coverage": {
+    "exported_images_reviewed": 13,
+    "exterior_images": 6,
+    "interior_images": 5,
+    "technical_or_outbuilding_images": 2,
+    "plans_or_documents": 0,
+    "unclassified_images": 0,
+    "comment": "Alle 13 exportierten Bilder visuell geprüft; keine Küche oder Pläne sichtbar."
+  },
+  "recommendation": "Prüfen, nur nach Energie- und Sanierungskalkulation weiterverfolgen.",
+  "next_steps": [
+    "Adresse und Grundstücksgrenzen bestätigen.",
+    "Energieausweis, Heizungsalter, Tank, Verbrauch und Sanierungsnachweise anfordern.",
+    "Kellerfeuchte, Dach, Elektrik, Fenster und Küche besichtigen.",
+    "Vergleichspreise und Sanierungsangebote einholen."
+  ],
+  "score_reasoning": "55/100: Grundstück und sichtbare Nutzbarkeit positiv, hoher Kaufpreis von rund 2.266 EUR/m² Wohnfläche und sehr schwache Energiekennzahlen sowie technische Unsicherheiten negativ. Eigenständige qualitative Bewertung.",
+  "limitations": [
+    "Nur exportierte Inseratbilder, keine Vor-Ort-Prüfung oder Exposé-Dokumente.",
+    "Keine Marktvergleichsdaten; keine bestätigte exakte Adresse."
+  ],
+  "price_assessment": {
+    "asking_price_eur": 349000,
+    "fair_value_low_eur": null,
+    "fair_value_high_eur": null,
+    "confidence": "niedrig",
+    "reasoning": "Ohne Vergleichsverkäufe und Sanierungsbefund kein belastbarer Verkehrswert."
+  },
+  "hauscheck_archive": {
+    "category": "stale",
+    "reason": "Auftragskennung gehört zu einem anderen Export (965e4c22506d statt 208948087ebc)",
+    "source_path": "ai_exchange/results/pending/00e1f275/hauscheck_analysis.json",
+    "archived_at": "2026-12-10T02:04:22.113511+00:00"
+  }
+}
