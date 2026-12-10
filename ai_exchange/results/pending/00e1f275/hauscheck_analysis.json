@@ -1,0 +1,248 @@
+{
+  "house_id": "00e1f275",
+  "analysis_request_id": "965e4c22506d440b91026bf1e9f7a2e4",
+  "analysis_date": "2026-12-10T05:00:04+00:00",
+  "new_score": 55,
+  "confidence": "mittel",
+  "summary": "Gesichert laut Export: 349.000 EUR, 154 m² Wohnfläche, 1.794 m² Grund, Baujahr 1970, HWB 320, fGEE 3,76, Ölzentralheizung laut Inserat. Abgeleitet: teilweise optisch erneuerte Wohnräume, energetischer Sanierungsbedarf wahrscheinlich. Unsicher: tatsächlicher technischer Zustand, genaue Adresse, Kosten und Marktwert.",
+  "positive_findings": [
+    "Gesichert im Inserat: großzügige Wohn- und Grundstücksfläche.",
+    "Sichtbar: Garten, Aussicht, Balkon, Garage, helle Wohnräume und Bad mit Fenster."
+  ],
+  "risk_findings": [
+    "Gesichert laut Export: sehr hoher HWB 320 und fGEE 3,76.",
+    "Abgeleitet: energetische Modernisierung wahrscheinlich sinnvoll.",
+    "Unsicher: Kellerfeuchte, Dach, Elektrik, Öltank, Fenster und Dämmung; keine Schadensdiagnose aus Fotos."
+  ],
+  "estimated_investment_eur": {
+    "low": null,
+    "high": null,
+    "confidence": "niedrig",
+    "comment": "Ohne Bauteilaufnahme und Angebote keine belastbare Kostenspanne."
+  },
+  "address_hints": [
+    {
+      "hint": "Kowaldstraße 2, 8552 Wies",
+      "basis": "Zwei Scout-Quellbeschreibungen nennen diese Adresse; Bild 07 zeigt Nummer 2. Listing führt nur Gemeinde und abweichenden Ortsnamen Eibiswald; nicht bestätigt.",
+      "confidence": "mittel"
+    }
+  ],
+  "image_findings": [
+    {
+      "image": "images/01.jpg",
+      "area": "Wohnraum",
+      "condition": "Gesichert sichtbar: Holzoptikboden, Glastür, Heizkörper, lose Deckenleitung.",
+      "positive": [
+        "Holzoptikboden, Glastür, Heizkörper, lose Deckenleitung"
+      ],
+      "risks": [
+        "Unsicher/Prüfbedarf: Elektroabschluss und Wandanschlüsse prüfen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/02.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Balkon, Rollläden, Garage im Sockelgeschoss.",
+      "positive": [
+        "Balkon, Rollläden, Garage im Sockelgeschoss"
+      ],
+      "risks": [
+        "Unsicher/Prüfbedarf: Dach und Dämmung nicht beurteilbar"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/03.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Garten mit Bäumen und weitem Hügelausblick.",
+      "positive": [
+        "Garten mit Bäumen und weitem Hügelausblick"
+      ],
+      "risks": [
+        "Unsicher/Prüfbedarf: Grundstücksgrenzen und Hangentwässerung offen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/04.jpg",
+      "area": "Bad",
+      "condition": "Gesichert sichtbar: Geflieste Wände, Eckbadewanne, WC, Fenster.",
+      "positive": [
+        "Geflieste Wände, Eckbadewanne, WC, Fenster"
+      ],
+      "risks": [
+        "Unsicher/Prüfbedarf: Abdichtung und Leitungsalter offen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/05.jpg",
+      "area": "Flur",
+      "condition": "Gesichert sichtbar: Fliesen, Heizkörper, Verteilerkasten.",
+      "positive": [
+        "Fliesen, Heizkörper, Verteilerkasten"
+      ],
+      "risks": [
+        "Unsicher/Prüfbedarf: Elektrik fachlich prüfen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/06.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Balkonfront, Garagentor, geschotterte Zufahrt.",
+      "positive": [
+        "Balkonfront, Garagentor, geschotterte Zufahrt"
+      ],
+      "risks": [
+        "Unsicher/Prüfbedarf: Balkonabdichtung und Sockel prüfen; Finger verdeckt kleinen Bildbereich"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/07.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Seitliche Putzfassade, Fenster, Hausnummer 2.",
+      "positive": [
+        "Seitliche Putzfassade, Fenster, Hausnummer 2"
+      ],
+      "risks": [
+        "Unsicher/Prüfbedarf: Dämmstandard und Fensteralter unbekannt"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/08.jpg",
+      "area": "Keller/Nebenraum",
+      "condition": "Gesichert sichtbar: Fliesen, offene Tür, Betonstufen, Feuerlöscher.",
+      "positive": [
+        "Fliesen, offene Tür, Betonstufen, Feuerlöscher"
+      ],
+      "risks": [
+        "Unsicher/Prüfbedarf: Verfärbungen am Wandfuß; Feuchtigkeit nicht nachgewiesen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/09.jpg",
+      "area": "Wohnraum",
+      "condition": "Gesichert sichtbar: Holzoptikboden und dekorative Fototapete.",
+      "positive": [
+        "Holzoptikboden und dekorative Fototapete"
+      ],
+      "risks": [
+        "Unsicher/Prüfbedarf: Untergrund und Sanierungsalter unbekannt"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/10.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Giebelseite, Außentreppe, Garten.",
+      "positive": [
+        "Giebelseite, Außentreppe, Garten"
+      ],
+      "risks": [
+        "Unsicher/Prüfbedarf: Treppensicherheit und Entwässerung prüfen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/11.jpg",
+      "area": "Außen",
+      "condition": "Gesichert sichtbar: Bepflanzung, erhöhte Terrasse mit Geländer.",
+      "positive": [
+        "Bepflanzung, erhöhte Terrasse mit Geländer"
+      ],
+      "risks": [
+        "Unsicher/Prüfbedarf: Geländer und Terrassenabdichtung prüfen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/12.jpg",
+      "area": "Wohnraum",
+      "condition": "Gesichert sichtbar: Große Fenster, Balkontür, Heizkörper, Holzoptikboden.",
+      "positive": [
+        "Große Fenster, Balkontür, Heizkörper, Holzoptikboden"
+      ],
+      "risks": [
+        "Unsicher/Prüfbedarf: Verglasung und Wärmeverluste unbekannt"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "image": "images/13.jpg",
+      "area": "Keller/Nebenraum",
+      "condition": "Gesichert sichtbar: Freiliegende Leitungen, Fliesen, Betonstufen.",
+      "positive": [
+        "Freiliegende Leitungen, Fliesen, Betonstufen"
+      ],
+      "risks": [
+        "Unsicher/Prüfbedarf: Leitungszustand und Wandfeuchte prüfen"
+      ],
+      "confidence": "mittel"
+    }
+  ],
+  "image_coverage": {
+    "exported_images_reviewed": 13,
+    "exterior_images": 6,
+    "interior_images": 5,
+    "technical_or_outbuilding_images": 2,
+    "plans_or_documents": 0,
+    "unclassified_images": 0,
+    "comment": "Alle 13 exportierten Bilder visuell geprüft. REMAX-Wasserzeichen, keine sichtbare KI- oder Symbolbildkennzeichnung; Authentizität nicht unabhängig bestätigt. Keine Küche oder Grundrisse im Export."
+  },
+  "recommendation": "Prüfen, aber vor Kaufpreisverhandlung Energieausweis, Sanierungsumfang und Vergleichspreise klären.",
+  "next_steps": [
+    "Vollständigen Energieausweis, Heizölverbrauch, Kessel- und Tankalter anfordern.",
+    "Dach, Dämmung, Fenster, Elektrik und Kellerfeuchte fachlich prüfen.",
+    "Grundrisse, Küchenzustand, Flächennachweis und genaue Adresse bestätigen lassen.",
+    "Regionale Vergleichsverkäufe und Sanierungsangebote einholen."
+  ],
+  "score_reasoning": "55/100: subjektiver Prüfscores aus großem Grundstück, Aussicht und teilweise gepflegter Optik, deutlich reduziert durch sehr schlechte Energiekennzahlen, Öl und ungeklärte technische Substanz. Kein Marktwertscore.",
+  "limitations": [
+    "Nur 13 exportierte Bilder bei 39 Medienreferenzen; keine vollständige Originalgalerie garantiert.",
+    "Kein Exposé-Dokument im Paket; keine Besichtigung oder unabhängige Marktwertermittlung.",
+    "Inseratsangaben sind keine bautechnisch bestätigten Tatsachen."
+  ],
+  "price_assessment": {
+    "asking_price_eur": 349000,
+    "fair_value_low_eur": null,
+    "fair_value_high_eur": null,
+    "suggested_first_offer_eur": null,
+    "suggested_target_price_eur": null,
+    "maximum_recommended_price_eur": null,
+    "confidence": "niedrig",
+    "reasoning": "Rund 2266 EUR/m² Wohnfläche einschließlich Grund; ohne Vergleichsverkäufe und Sanierungskosten kein belastbarer Zielpreis."
+  },
+  "investment_items": [
+    {
+      "category": "Energie",
+      "measure": "Heizung und Gebäudehülle energetisch untersuchen",
+      "priority": "kurzfristig",
+      "low_eur": null,
+      "high_eur": null,
+      "confidence": "mittel",
+      "basis": "HWB 320, fGEE 3,76, Öl laut Inserat"
+    },
+    {
+      "category": "Keller/Technik",
+      "measure": "Feuchte und Leitungen prüfen; Maßnahmen erst nach Befund",
+      "priority": "unklar",
+      "low_eur": null,
+      "high_eur": null,
+      "confidence": "niedrig",
+      "basis": "Bilder 08 und 13"
+    }
+  ],
+  "estimated_total_cost_eur": {
+    "low": null,
+    "high": null,
+    "confidence": "niedrig",
+    "includes_purchase_price": true,
+    "includes_acquisition_costs": false,
+    "comment": "Zielkaufpreis und Investitionen nicht belastbar bestimmbar."
+  }
+}
